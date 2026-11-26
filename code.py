@@ -1,4 +1,3 @@
-
 import streamlit as st
 
 # Application title
@@ -82,3 +81,7 @@ if st.button("Check My Health"):
         st.subheader("Final Health Message")
         st.write("Thank you", name, "for using Daily Health Checker!")
         st.write("Remember: Eat healthy, sleep well and stay active.")
+
+# Reset Button
+if st.button("Reset"):
+    st.rerun()
